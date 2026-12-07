@@ -31,14 +31,15 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 ### [Untitled Cowboy Game](https://github.com/Doeugh/CowboyStandoffGame)
 > **Built with:** Unity · C#
-> 
+>
 > Small little game to pass the time
+
 <details>
 <summary>Click to view more</summary>
 
-[![Untitled Cowboy Game](./Images/UntitledCowboyGameTest.png)
+![Untitled Cowboy Game](./Images/UntitledCowboyGameTest.png)
 
-> Sneak peak of my developing art style for games going forward
+> Sneak peek of my developing art style for games going forward
 
 </details>
 
