@@ -28,6 +28,14 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat&logo=blender&logoColor=white)
 
 ## Current Projects
+
+### [Untitled Game](https://github.com/Doeugh/PremuimHospitalService)
+> **Built with:** Unity · C#
+> 
+> Small little game to pass the time
+
+
+## Past Projects 
 ### [Sphere Games Re-Inked](https://github.com/Doeugh/RollABall2)
 > **Built with:** Unity · C#
 > 
@@ -41,14 +49,6 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 </details>
 
-
-### [UnCloudy Valley](https://github.com/Doeugh/UnCloudyValley)
-> **Built with:** Unity · C#
-> 
-> My current passion project
-
-
-## Past Projects 
 ### [Country-Side Bakery](https://github.com/Doeugh/GameEngFinal) 
 > **Built with:** Unity · C#
 > 
