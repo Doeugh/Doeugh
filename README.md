@@ -38,7 +38,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 [![Untitled Cowboy Game](./Images/UntitledCowboyGameTest.png)
 
-> Sneak peak of my developing art style for games
+> Sneak peak of my developing art style for games going forward
 
 </details>
 
