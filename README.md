@@ -33,6 +33,14 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 > **Built with:** Unity · C#
 > 
 > Small little game to pass the time
+<details>
+<summary>Click to view more</summary>
+
+[![Untitled Cowboy Game](./Images/UntitledCowboyGameTest.png)]
+
+> Sneak peak of my developing art style for games
+
+</details>
 
 ### [UnCloudy Valley](https://github.com/Doeugh/UnCloudyValley)
 > **Built with:** Unity · C#
