@@ -29,7 +29,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 ## Current Projects
 
-### [Untitled Game](https://github.com/Doeugh/PremuimHospitalService)
+### [Untitled Cowboy Game](https://github.com/Doeugh/UntitledCowboyGame)
 > **Built with:** Unity · C#
 > 
 > Small little game to pass the time
