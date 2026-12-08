@@ -51,12 +51,14 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 ## Past Projects 
 ### [Sphere Games Re-Inked](https://github.com/Doeugh/RollABall2)
 > **Built with:** Unity · C#
-> 
-> This project is a remaster of my old Sphere games project, based on Unity's Roll a Ball tutorial
+>
+> This project is a remaster of my old Sphere games project, based on Unity's Roll a Ball tutorial.
 <details>
 <summary>Click to view more</summary>
 
-[![Sphere Games Re-Inked](./Images/SphereGameReInkedThumbnail.gif)](https://www.youtube.com/watch?v=EX2NQWmIsG4&list=PLRwbMqLodTPA)
+<a href="https://www.youtube.com/watch?v=EX2NQWmIsG4&list=PLRwbMqLodTPA">
+  <img src="./Images/SphereGameReInkedThumbnail.gif" width="600">
+</a>
 
 > Sphere Games Re-Inked Dev Log Playlist
 
