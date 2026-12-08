@@ -57,7 +57,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <summary>Click to view more</summary>
 
 <a href="https://www.youtube.com/watch?v=EX2NQWmIsG4&list=PLRwbMqLodTPA">
-  <img src="./Images/SphereGameReInkedThumbnail.gif" width="600">
+  <img src="./Images/SphereGameReInkedThumbnail.gif" width="100%">
 </a>
 
 > Sphere Games Re-Inked Dev Log Playlist
