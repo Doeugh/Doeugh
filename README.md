@@ -37,7 +37,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <details>
 <summary>Click to view more</summary>
 
-![Untitled Cowboy Game](./Images/UntitledCowboyGameTest.png)
+![Bizarre Standoff](./Images/UntitledCowboyGameTest.png)
 
 > Sneak peek of the game, and for my developing art style for future games
 
