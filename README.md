@@ -60,7 +60,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 > Sphere Games Re-Inked Dev Log Playlist
 
-[Click here to play it]([https://github.com/Doeugh/GameEngFinal](https://doeugh.itch.io/sphere-games)) 
+[Click here to play it](https://doeugh.itch.io/sphere-games)
 > Link to Itch.io
 
 </details>
