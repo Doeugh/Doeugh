@@ -56,7 +56,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <details>
 <summary>Click to view more</summary>
 
-[![Sphere Games Re-Inked](./Images/SphereGamesRe-InkedMainMenu.png)](https://www.youtube.com/watch?v=EX2NQWmIsG4&list=PLRwbMqLodTPA)
+[![Sphere Games Re-Inked](./Images/SphereGamesReInkedNewThumbnail.png)](https://www.youtube.com/watch?v=EX2NQWmIsG4&list=PLRwbMqLodTPA)
 
 > Sphere Games Re-Inked Dev Log Playlist
 
