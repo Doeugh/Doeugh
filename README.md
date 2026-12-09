@@ -51,6 +51,13 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 > 
 > My current passion project
 
+<details>
+<summary>Click to view more</summary>
+
+> Nothing to see here yet...
+
+</details>
+
 ## Past Projects 
 ### [Sphere Games Re-Inked](https://github.com/Doeugh/RollABall2)
 > **Built with:** Unity · C#
