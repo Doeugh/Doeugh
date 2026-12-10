@@ -55,7 +55,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <summary>Click to view more</summary>
 
 <a>
-  <img src="./Images/UntitledPoolGame.gif" width="100%">
+  <img src="./Images/UntitledPoolGame.png" width="100%">
 </a>
 
 
