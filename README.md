@@ -42,7 +42,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 </a>
 
 
-> Sneak peek of the game, and for my developing art style for future games
+> The "game" has; Dismemberment, Procedural Animations for walking, Working gun using the cursor to aim
 
 </details>
 
