@@ -37,12 +37,29 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <details>
 <summary>Click to view more</summary>
 
-<a href="https://www.youtube.com/watch?v=EX2NQWmIsG4&list=PLRwbMqLodTPA">
+<a>
   <img src="./Images/BizzareShootout.gif" width="100%">
 </a>
 
 
 > The "game" has; Dismemberment, Procedural Animations for walking, Working gun using the cursor to aim
+
+</details>
+
+### [Untitled Pool Game](https://github.com/Doeugh/UntitledPoolGame)
+> **Built with:** Unity · C#
+>
+> Small Horror esc game where the player plays a deadly game of pool
+
+<details>
+<summary>Click to view more</summary>
+
+<a>
+  <img src="./Images/UntitledPoolGame.gif" width="100%">
+</a>
+
+
+> Sneak peak at the game
 
 </details>
 
