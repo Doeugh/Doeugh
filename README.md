@@ -42,7 +42,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 </a>
 
 
-> Sneak peak at the game
+> Click to see the Alpha Game Showcase
 
 </details>
 
