@@ -38,7 +38,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <summary>Click to view more</summary>
 
 <a href="https://youtu.be/7XGutrdl1iM">
-  <img src="./Images/UntitledPoolGame.png" width="100%">
+  <img src="./Images/ExeCUEtionThumbnail.png" width="100%">
 </a>
 
 
