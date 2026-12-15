@@ -68,7 +68,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <summary>Click to view more</summary>
 
 <a>
-  <img src="./Images/BizzareShootout.gif" width="100%">
+  <img src="./Images/StandoffTest.gif" width="100%">
 </a>
 
 
