@@ -29,7 +29,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 ## Current Projects
 
-### [Untitled Pool Game](https://github.com/Doeugh/UntitledPoolGame)
+### [ExeCUEtion](https://github.com/Doeugh/UntitledPoolGame)
 > **Built with:** Unity · C#
 >
 > Small Horror esc game where the player plays a deadly game of pool
@@ -37,7 +37,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 <details>
 <summary>Click to view more</summary>
 
-<a>
+<a href="https://youtu.be/7XGutrdl1iM">
   <img src="./Images/UntitledPoolGame.png" width="100%">
 </a>
 
@@ -59,7 +59,7 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 </details>
 
 ## Past Projects 
-### [Bizarre Standoff](https://github.com/Doeugh/CowboyStandoffGame)
+### [Standoff Test](https://github.com/Doeugh/CowboyStandoffGame)
 > **Built with:** Unity · C#
 >
 > Testing out procedural animations & dismemberment
