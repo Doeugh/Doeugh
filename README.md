@@ -29,6 +29,19 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 ## Current Projects
 
+### [UnCloudy Valley](https://github.com/Doeugh/UnCloudyValley)
+> **Built with:** Unity · C#
+> 
+> My current passion project
+
+<details>
+<summary>Click to view more</summary>
+
+> Nothing to see here yet...
+
+</details>
+
+## Past Projects 
 ### [ExeCUEtion](https://github.com/Doeugh/UntitledPoolGame)
 > **Built with:** Unity · C#
 >
@@ -46,19 +59,6 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 
 </details>
 
-### [UnCloudy Valley](https://github.com/Doeugh/UnCloudyValley)
-> **Built with:** Unity · C#
-> 
-> My current passion project
-
-<details>
-<summary>Click to view more</summary>
-
-> Nothing to see here yet...
-
-</details>
-
-## Past Projects 
 ### [Standoff Test](https://github.com/Doeugh/CowboyStandoffGame)
 > **Built with:** Unity · C#
 >
@@ -135,13 +135,6 @@ During my studies, I'm mainly focused on improving my programming skills and bec
 > Full Gameplay Walkthrough for The Surgery
 
 </details>
-
-
-### [Playable RPG](https://github.com/Doeugh/RPGPlayable)
-> **Built with:** C#
-> 
-> A small console RPG game
-
 
 ## Media Links
 ### [YouTube Channel](https://www.youtube.com/@Xander-GameDev) 
